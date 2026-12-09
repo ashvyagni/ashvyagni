@@ -51,7 +51,32 @@ watch stars live and die — and see what happens to the civilizations living th
 <summary><b>Outer orbit — every other repo</b></summary>
 <br>
 
-## ✦ Tools I actually use
+**AI / tools** —
+[X-Trace](https://github.com/ashvyagni/X-Trace) ·
+[Model-H-Hub](https://github.com/ashvyagni/Model-H-Hub) ·
+[PromptPress](https://github.com/ashvyagni/PromptPress---AI-WEBSITE-BUILDER) ·
+[AIM](https://github.com/ashvyagni/AIM) ·
+[Semiconductor-Imagery-LLM](https://github.com/ashvyagni/Semiconductor-Imagery-LLM) ·
+[CivSYS](https://github.com/ashvyagni/CivSYS) ·
+[wall-e](https://github.com/ashvyagni/wall-e-) ·
+[primetrade-ds-task](https://github.com/ashvyagni/primetrade-ds-task)
+
+**Games / builds** —
+[Vowed](https://github.com/ashvyagni/Vowed) *(wip)* ·
+[MirrorBound](https://github.com/ashvyagni/MirrorBound) ·
+[echorunner](https://github.com/ashvyagni/echorunner) ·
+[adaptive-rpg-game](https://github.com/ashvyagni/adaptive-rpg-game) ·
+[Exodus](https://github.com/ashvyagni/Exodus) ·
+[HealPlus](https://github.com/ashvyagni/HealPlus) ·
+[Crammed](https://github.com/ashvyagni/Crammed) ·
+[portfolio](https://github.com/ashvyagni/portfolioashwin) ·
+[python-banking-system](https://github.com/ashvyagni/python-banking-system) ·
+[PS5X](https://github.com/ashvyagni/PS5X---AnyPS5-Emulator) ·
+[promo website template](https://github.com/ashvyagni/Product-Promotional-Website-Template) ·
+[20 Python projects](https://github.com/ashvyagni/20-Beginner-To-Intermediate-Python-Projects) ·
+[neetcode-submissions](https://github.com/ashvyagni/neetcode-submissions)
+
+</details>
 
 <p>
   <img src="https://skillicons.dev/icons?i=rust,py,ts,react,nextjs,threejs,vite,godot,java,cs,pytorch,opencv,fastapi,blender&perline=14&theme=dark" alt="Rust, Python, TypeScript, React, Next.js, Three.js, Vite, Godot, Java, C#, PyTorch, OpenCV, FastAPI, Blender">
