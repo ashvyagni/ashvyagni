@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 272" width="600" height="272" role="img" aria-labelledby="t">
+<title id="t">Axiom: Denoise + 2× super-res for SEM/TEM. SEMICON India 2026, KLA track. Built with python · pytorch. Status: hackathon.</title>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#fff" opacity=".035"/></pattern>
+  <linearGradient id="sweep" x1="0" x2="1"><stop offset="0" stop-color="#FF6A13" stop-opacity="0"/><stop offset=".5" stop-color="#FF6A13" stop-opacity=".16"/><stop offset="1" stop-color="#FF6A13" stop-opacity="0"/></linearGradient>
+</defs>
+<style>
+  .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .up { transform-box: fill-box; animation: up .9s cubic-bezier(.16,1,.3,1) backwards; }
+  @keyframes up { from { transform: translateY(105%); } }
+  .wipe { transform-box: fill-box; transform-origin: left; animation: wipe .7s cubic-bezier(.7,0,.2,1) backwards; }
+  @keyframes wipe { from { transform: scaleX(0); } }
+  .fade { animation: fade .8s ease-out backwards; }
+  @keyframes fade { from { opacity: 0; } }
+  .pop { transform-box: fill-box; transform-origin: center; animation: pop .6s cubic-bezier(.34,1.56,.64,1) backwards; }
+  @keyframes pop { from { transform: scale(.4); opacity: 0; } }
+  .slide { transform-box: fill-box; animation: slide .9s cubic-bezier(.16,1,.3,1) backwards; }
+  @keyframes slide { from { transform: translateX(-40px); opacity: 0; } }
+  .blink { animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .sweep { animation: sweep 5s cubic-bezier(.6,0,.4,1) infinite; }
+  @keyframes sweep { from { transform: translateX(-400px); } to { transform: translateX(1000px); } }
+  .pulse { animation: pulse 2.4s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity: .35; } }
+  .flow { animation: flow 2.2s linear infinite; }
+  @keyframes flow { to { stroke-dashoffset: -64; } }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="600" height="272" rx="18" fill="#0B0A09"/>
+<clipPath id="cc"><path d="M34,8 H592 V238 L566,264 H8 V34 Z"/></clipPath>
+<path d="M34,8 H592 V238 L566,264 H8 V34 Z" fill="#14120F" stroke="#2B2723" stroke-width="2"/>
+<g clip-path="url(#cc)"><rect class="sweep" x="0" y="0" width="220" height="272" fill="url(#sweep)" opacity=".6"/></g>
+<text x="34" y="50" class="m" font-size="16" fill="#A59D93" letter-spacing="2">Q-05</text>
+<path d="M454.73,30 H566.0 V52 L560.0,58 H448.73 V36 Z" fill="none" stroke="#FF6A13" stroke-width="1.5"/>
+<circle cx="462.73" cy="44" r="4" fill="#FF6A13" class="pulse"/>
+<text x="474.73" y="49" class="m" font-size="15" fill="#FF6A13" letter-spacing="1">HACKATHON</text>
+<path d="M32.64 124.0 39.744 72.8H54.848L61.952 124.0H52.096000000000004L51.007999999999996 113.312H43.584L42.496 124.0ZM44.480000000000004 104.864H50.112L48.96 93.536L48.192 81.24799999999999H46.4L45.632 93.536ZM63.967999999999996 124.0 71.968 97.376 64.16 72.8H73.568L76.896 84.768L77.728 93.536H79.008L79.84 84.768L83.03999999999999 72.8H92.44800000000001L85.024 97.696L92.64 124.0H83.232L79.84 111.392L79.008 101.984H77.728L76.896 111.392L73.376 124.0ZM96.57600000000001 124.0V72.8H106.176V124.0ZM125.248 124.64Q118.208 124.64 115.05600000000001 121.664Q111.90400000000001 118.688 111.744 111.776Q111.68 108.64 111.648 105.24799999999999Q111.616 101.856 111.616 98.368Q111.616 94.88 111.648 91.488Q111.68 88.096 111.744 84.96000000000001Q111.90400000000001 78.08 115.05600000000001 75.12Q118.208 72.16 125.248 72.16Q132.32 72.16 135.392 75.12Q138.464 78.08 138.68800000000002 84.96000000000001Q138.816 88.16 138.88 91.55199999999999Q138.94400000000002 94.944 138.94400000000002 98.416Q138.94400000000002 101.888 138.88 105.26400000000001Q138.816 108.64 138.68800000000002 111.776Q138.464 118.688 135.392 121.664Q132.32 124.64 125.248 124.64ZM125.248 116.832Q127.13600000000001 116.832 128.096 115.984Q129.056 115.136 129.088 113.568Q129.248 110.304 129.312 106.4Q129.376 102.496 129.376 98.368Q129.376 94.24 129.312 90.336Q129.248 86.432 129.088 83.168Q129.056 81.632 128.06400000000002 80.8Q127.072 79.96799999999999 125.248 79.96799999999999Q123.424 79.96799999999999 122.416 80.8Q121.408 81.632 121.34400000000001 83.168Q121.21600000000001 86.432 121.13600000000001 90.336Q121.05600000000001 94.24 121.05600000000001 98.368Q121.05600000000001 102.496 121.13600000000001 106.4Q121.21600000000001 110.304 121.34400000000001 113.568Q121.408 115.136 122.416 115.984Q123.424 116.832 125.248 116.832ZM144.352 124.0V72.8H159.776L164.0 92.19200000000001L164.832 115.55199999999999H166.496L167.264 92.19200000000001L171.552 72.8H186.912V124.0H177.312V108.256L179.168 81.24799999999999H177.44L174.752 108.896L170.784 124.0H160.48L156.576 108.896L153.824 81.24799999999999H152.16L153.952 108.256V124.0Z" fill="#F2EDE6"/>
+<text x="34" y="164" class="m" font-size="18" fill="#A59D93">Denoise + 2× super-res for SEM/TEM.</text>
+<text x="34" y="191" class="m" font-size="18" fill="#A59D93">SEMICON India 2026, KLA track.</text>
+<rect x="34" y="230" width="18" height="3" fill="#FF6A13"/>
+<text x="60" y="237" class="m" font-size="15" fill="#6E675F" letter-spacing="1">python · pytorch</text>
+<text x="564" y="238" class="m" font-size="16" fill="#FF6A13" text-anchor="end">OPEN ▸</text>
+</svg>
