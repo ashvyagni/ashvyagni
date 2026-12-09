@@ -40,7 +40,6 @@ watch stars live and die — and see what happens to the civilizations living th
 | Project | What it is | Built with |
 |---|---|---|
 | [**chaoschess**](https://github.com/ashvyagni/chaoschess) | UCI chess engine with a "Chaos" personality — a deterministic alternative policy, not randomness. Every strength claim measured. | Rust · PySide6 |
-| [**Vowed**](https://github.com/ashvyagni/Vowed) | Martial-combat action RPG. An inherited Beast Soul changes how you fight — you learn powers, not equip them. | Godot |
 | [**Crown & Capital**](https://github.com/ashvyagni/crownandcapital) | Illustrated city-trading board game. 2–20 seats, local or private online rooms, one shared rules engine. | TypeScript |
 | [**Zivo**](https://github.com/ashvyagni/Zivo) | Image restoration model across domains — photos, microscopy, SEM. In development. | Python · PyTorch |
 | [**Axiom**](https://github.com/ashvyagni/Axiom) | Denoising + 2× super-resolution for semiconductor SEM/TEM images. SEMICON India Hackathon 2026, KLA track. | Python · PyTorch |
