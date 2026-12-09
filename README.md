@@ -56,7 +56,7 @@
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=rust,py,ts,react,nextjs,threejs,vite,godot,java,cs,pytorch,opencv,fastapi,blender&perline=14&theme=dark" alt="Rust, Python, TypeScript, React, Next.js, Three.js, Vite, Godot, Java, C#, PyTorch, OpenCV, FastAPI, Blender">
+  <img src="assets/skill-tree.svg" width="100%" alt="Skill tree. Languages: Rust, Python, TypeScript, JavaScript, Java, GDScript, C#, Bash, HTML/CSS. AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib, Streamlit, CUDA/NVIDIA. Web/graphics: React, Next.js, Node.js, Vite, Tailwind, Three.js, WebGL, OpenGL, Electron, React Native, FastAPI, Flask, Framer, Sass, Web3.js, WordPress, AssemblyScript. Data/ship: Postgres, Supabase, Prisma, MongoDB, Firebase, Vercel, Netlify, Oracle, Docker, GitHub Actions, Git, GitLab, Gradle, Fastlane, Playwright, OpenAPI, Arduino. Creative: Blender, Unity, Godot, Figma, After Effects, Premiere, Photoshop, Canva, FFmpeg, Notion, Tampermonkey, Windows Terminal. Side quests: Steam, Riot, Epic, EA, AMD.">
 </p>
 
 <br>
