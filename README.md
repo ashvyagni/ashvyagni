@@ -47,6 +47,8 @@ watch stars live and die — and see what happens to the civilizations living th
 | [**Vantage**](https://github.com/ashvyagni/Vantage) | Finds where a photo was taken from EXIF, metadata and AI, with confidence levels. | TypeScript |
 | [**civ-rl**](https://github.com/ashvyagni/civ-rl) | Multi-agent sim where AI civilizations evolve distinct strategies, with live decision-tree visualization. | TypeScript |
 
+<details>
+<summary><b>Outer orbit — every other repo</b></summary>
 <br>
 
 ## ✦ Tools I actually use
