@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Ashwin — builds things that should've been smaller">
+  <a href="https://ashwinforge.vercel.app"><img src="assets/player.svg" width="100%" alt="Player 1: Ashwin (@ashvyagni). Class: systems builder. Builds simulations, engines, games and models. 29 public projects, 3 hackathons, 7 languages, playing since 2025."></a>
 </p>
 
 Student. I build universe simulators, chess engines, games and AI models — usually bigger than they should be.
