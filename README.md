@@ -7,6 +7,14 @@ Most of what I know I picked up by starting projects I wasn't qualified to build
 
 <br>
 
+## ✦ `~/universe` — everything I've built, in orbit
+
+<p align="center">
+  <img src="assets/orbit-projects.svg" width="100%" alt="Orbit map of all my projects. Flagships: Cosmogon, chaoschess, Crown & Capital, Zivo, ContextOS, Axiom. AI and tools: Vantage, civ-rl, X-Trace, Model-H-Hub, PromptPress, AIM, Semiconductor-Imagery-LLM, CivSYS, wall-e, primetrade. Games and builds: Vowed, MirrorBound, echorunner, adaptive-rpg-game, Exodus, HealPlus, Crammed, portfolio, banking sim, PS5X, promo template, Python projects, NeetCode.">
+</p>
+
+<br>
+
 ## ✦ Flagship — [Cosmogon](https://github.com/ashvyagni/cosmogon)
 
 **A free universe sandbox that remembers.** Start from the real Solar System, throw planets and black holes,
