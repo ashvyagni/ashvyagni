@@ -1,5 +1,6 @@
-# 💫 About Me:
-🔭 Building weird, ambitious projects that probably should've been smaller.<br><br>👯 AI projects, open source, developer tools, and anything that makes people say "wait, that's actually cool."<br><br>🤝 Machine learning, computer vision, and engineering problems that make my brain hurt in a good way.<br><br>🌱 Computer Vision, AI Engineering, React, Firebase, and whatever technology my current project forces me to learn.<br><br>💬 Python, AI tools, project building, open source, and over-engineering portfolio websites.<br><br>⚡ Most of my skills were acquired by starting projects I wasn't qualified to build.
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Ashwin — builds things that should've been smaller">
+</p>
 
 
 ## 🌐 Socials:
