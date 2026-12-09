@@ -35,7 +35,7 @@ watch stars live and die — and see what happens to the civilizations living th
 
 <br>
 
-## ✦ Also in orbit
+## ✦ Inner orbit
 
 | Project | What it is | Built with |
 |---|---|---|
