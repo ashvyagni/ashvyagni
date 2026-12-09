@@ -59,9 +59,9 @@
   <img src="assets/skill-tree.svg" width="100%" alt="Skill tree. Languages: Rust, Python, TypeScript, JavaScript, Java, GDScript, C#, Bash, HTML/CSS. AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib, Streamlit, CUDA/NVIDIA. Web/graphics: React, Next.js, Node.js, Vite, Tailwind, Three.js, WebGL, OpenGL, Electron, React Native, FastAPI, Flask, Framer, Sass, Web3.js, WordPress, AssemblyScript. Data/ship: Postgres, Supabase, Prisma, MongoDB, Firebase, Vercel, Netlify, Oracle, Docker, GitHub Actions, Git, GitLab, Gradle, Fastlane, Playwright, OpenAPI, Arduino. Creative: Blender, Unity, Godot, Figma, After Effects, Premiere, Photoshop, Canva, FFmpeg, Notion, Tampermonkey, Windows Terminal. Side quests: Steam, Riot, Epic, EA, AMD.">
 </p>
 
-<br>
-
-## ✦ Find me
+<p align="center">
+  <img src="assets/h-continue.svg" width="100%" alt="Continue?">
+</p>
 
 [![Portfolio](https://img.shields.io/badge/portfolio-ashwinforge-F5B544?style=flat-square&labelColor=0A0A0B)](https://ashwinforge.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0B?style=flat-square&logo=linkedin&logoColor=F5B544)](https://www.linkedin.com/in/ashwin-dandotiya-3209083b1/)
