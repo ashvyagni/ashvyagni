@@ -2,13 +2,6 @@
   <a href="https://ashwinforge.vercel.app"><img src="assets/player.svg" width="100%" alt="Player 1: Ashwin (@ashvyagni). Class: systems builder. Builds simulations, engines, games and models. 29 public projects, 3 hackathons, 7 languages, playing since 2025."></a>
 </p>
 
-Student. I build universe simulators, chess engines, games and AI models — usually bigger than they should be.
-Most of what I know I picked up by starting projects I wasn't qualified to build.
-
-<br>
-
-## ✦ `~/universe` — everything I've built, in orbit
-
 <p align="center">
   <img src="assets/orbit-projects.svg" width="100%" alt="Orbit map of all my projects. Flagships: Cosmogon, chaoschess, Crown & Capital, Zivo, ContextOS, Axiom. AI and tools: Vantage, civ-rl, X-Trace, Model-H-Hub, PromptPress, AIM, Semiconductor-Imagery-LLM, CivSYS, wall-e, primetrade. Games and builds: Vowed, MirrorBound, echorunner, adaptive-rpg-game, Exodus, HealPlus, Crammed, portfolio, banking sim, PS5X, promo template, Python projects, NeetCode.">
 </p>
