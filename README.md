@@ -52,7 +52,7 @@
 </details>
 
 <p align="center">
-  <img src="assets/orbit-stack.svg" width="100%" alt="Orbit map of my tech stack. Languages: Rust, Python, TypeScript, JavaScript, Java, C#, GDScript, Bash, HTML/CSS. AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib, Streamlit, NVIDIA. Web and graphics: React, Next.js, Node.js, Vite, Tailwind, Three.js, WebGL, OpenGL, Electron, React Native, FastAPI, Flask, Framer, Sass, Web3.js, WordPress, AssemblyScript. Data and shipping: Postgres, Supabase, Prisma, MongoDB, Firebase, Vercel, Netlify, Oracle, Docker, GitHub Actions, Git, GitLab, Gradle, Fastlane, Playwright, OpenAPI, Arduino. Creative: Blender, Unity, Godot, Figma, After Effects, Premiere, Photoshop, Canva, FFmpeg, Notion, Tampermonkey, Windows Terminal. Off-duty: Steam, Riot, Epic, EA, AMD.">
+  <img src="assets/achievements.svg" width="100%" alt="Achievements unlocked. Shipped: Cosmogon v2.0.0, mac + win. Hackathons ×3: SEMICON India, ForgeAI, Vinhack. Engine builder: UCI chess engine in Rust. Repo hoarder: 29 public repos, since 2025.">
 </p>
 
 <p align="center">
