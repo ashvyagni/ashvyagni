@@ -78,7 +78,15 @@ watch stars live and die — and see what happens to the civilizations living th
 
 </details>
 
-<p>
+<br>
+
+## ✦ `--stack --all`
+
+<p align="center">
+  <img src="assets/orbit-stack.svg" width="100%" alt="Orbit map of my tech stack. Languages: Rust, Python, TypeScript, JavaScript, Java, C#, GDScript, Bash, HTML/CSS. AI/ML: PyTorch, TensorFlow, scikit-learn, OpenCV, NumPy, Pandas, Matplotlib, Streamlit, NVIDIA. Web and graphics: React, Next.js, Node.js, Vite, Tailwind, Three.js, WebGL, OpenGL, Electron, React Native, FastAPI, Flask, Framer, Sass, Web3.js, WordPress, AssemblyScript. Data and shipping: Postgres, Supabase, Prisma, MongoDB, Firebase, Vercel, Netlify, Oracle, Docker, GitHub Actions, Git, GitLab, Gradle, Fastlane, Playwright, OpenAPI, Arduino. Creative: Blender, Unity, Godot, Figma, After Effects, Premiere, Photoshop, Canva, FFmpeg, Notion, Tampermonkey, Windows Terminal. Off-duty: Steam, Riot, Epic, EA, AMD.">
+</p>
+
+<p align="center">
   <img src="https://skillicons.dev/icons?i=rust,py,ts,react,nextjs,threejs,vite,godot,java,cs,pytorch,opencv,fastapi,blender&perline=14&theme=dark" alt="Rust, Python, TypeScript, React, Next.js, Three.js, Vite, Godot, Java, C#, PyTorch, OpenCV, FastAPI, Blender">
 </p>
 
