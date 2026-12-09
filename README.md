@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/orbit-projects.svg" width="100%" alt="Orbit map of all my projects. Flagships: Cosmogon, chaoschess, Crown & Capital, Zivo, ContextOS, Axiom. AI and tools: Vantage, civ-rl, X-Trace, Model-H-Hub, PromptPress, AIM, Semiconductor-Imagery-LLM, CivSYS, wall-e, primetrade. Games and builds: Vowed, MirrorBound, echorunner, adaptive-rpg-game, Exodus, HealPlus, Crammed, portfolio, banking sim, PS5X, promo template, Python projects, NeetCode.">
+  <a href="https://github.com/ashvyagni/cosmogon"><img src="assets/quest-cosmogon.svg" width="100%" alt="Main quest: Cosmogon. A free universe sandbox that remembers: start from the real Solar System, throw planets and black holes, watch stars live and die, and see what happens to the civilizations living through it. Rust. Shipped v2.0.0 for macOS and Windows."></a>
 </p>
 
 <br>
