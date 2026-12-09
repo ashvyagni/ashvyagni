@@ -43,7 +43,7 @@ watch stars live and die — and see what happens to the civilizations living th
 | [**Crown & Capital**](https://github.com/ashvyagni/crownandcapital) | Illustrated city-trading board game. 2–20 seats, local or private online rooms, one shared rules engine. | TypeScript |
 | [**Zivo**](https://github.com/ashvyagni/Zivo) | Image restoration model across domains — photos, microscopy, SEM. In development. | Python · PyTorch |
 | [**ContextOS**](https://github.com/ashvyagni/ContextOS) | Static analysis that maps a repo into a behavioral graph: files, symbols, routes, components, capabilities. | TypeScript |
-| [**civ-rl**](https://github.com/ashvyagni/civ-rl) | Multi-agent sim where AI civilizations evolve distinct strategies, with live decision-tree visualization. | TypeScript |
+| [**Axiom**](https://github.com/ashvyagni/Axiom) | Denoising + 2× super-resolution for semiconductor SEM/TEM images. SEMICON India Hackathon 2026, KLA track. | Python · PyTorch |
 | [**Vantage**](https://github.com/ashvyagni/Vantage) | Finds where a photo was taken from EXIF, metadata and AI, with confidence levels. | TypeScript |
 
 <br>
