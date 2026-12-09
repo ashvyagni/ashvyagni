@@ -10,15 +10,14 @@
   <img src="assets/h-quests.svg" width="100%" alt="Quest log">
 </p>
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**chaoschess**](https://github.com/ashvyagni/chaoschess) | UCI chess engine with a "Chaos" personality — a deterministic alternative policy, not randomness. Every strength claim measured. | Rust · PySide6 |
-| [**Crown & Capital**](https://github.com/ashvyagni/crownandcapital) | Illustrated city-trading board game. 2–20 seats, local or private online rooms, one shared rules engine. | TypeScript |
-| [**Zivo**](https://github.com/ashvyagni/Zivo) | Image restoration model across domains — photos, microscopy, SEM. In development. | Python · PyTorch |
-| [**ContextOS**](https://github.com/ashvyagni/ContextOS) | Static analysis that maps a repo into a behavioral graph: files, symbols, routes, components, capabilities. | TypeScript |
-| [**Axiom**](https://github.com/ashvyagni/Axiom) | Denoising + 2× super-resolution for semiconductor SEM/TEM images. SEMICON India Hackathon 2026, KLA track. | Python · PyTorch |
-| [**Vantage**](https://github.com/ashvyagni/Vantage) | Finds where a photo was taken from EXIF, metadata and AI, with confidence levels. | TypeScript |
-| [**civ-rl**](https://github.com/ashvyagni/civ-rl) | Multi-agent sim where AI civilizations evolve distinct strategies, with live decision-tree visualization. | TypeScript |
+<p align="center">
+  <a href="https://github.com/ashvyagni/chaoschess"><img src="assets/quest-chaoschess.svg" width="49%" alt="chaoschess: UCI chess engine with a Chaos personality, a deterministic alternative policy. Rust, PySide6. Active."></a>
+  <a href="https://github.com/ashvyagni/crownandcapital"><img src="assets/quest-crown.svg" width="49%" alt="Crown & Capital: illustrated city-trading board game, 2–20 seats, private online rooms. TypeScript. Playable."></a>
+  <a href="https://github.com/ashvyagni/Zivo"><img src="assets/quest-zivo.svg" width="49%" alt="Zivo: image restoration across domains: photos, microscopy, SEM. Python, PyTorch. In development."></a>
+  <a href="https://github.com/ashvyagni/ContextOS"><img src="assets/quest-contextos.svg" width="49%" alt="ContextOS: maps a repo into a behavioral graph of symbols, routes and components. TypeScript. Demo."></a>
+  <a href="https://github.com/ashvyagni/Axiom"><img src="assets/quest-axiom.svg" width="49%" alt="Axiom: denoising and 2× super-resolution for SEM/TEM images. SEMICON India Hackathon 2026, KLA track. Python, PyTorch."></a>
+  <a href="https://github.com/ashvyagni/Vantage"><img src="assets/quest-vantage.svg" width="49%" alt="Vantage: finds where a photo was taken from EXIF, metadata and AI. TypeScript."></a>
+</p>
 
 <details>
 <summary><b>Outer orbit — every other repo</b></summary>
