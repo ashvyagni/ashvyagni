@@ -6,29 +6,9 @@
   <a href="https://github.com/ashvyagni/cosmogon"><img src="assets/quest-cosmogon.svg" width="100%" alt="Main quest: Cosmogon. A free universe sandbox that remembers: start from the real Solar System, throw planets and black holes, watch stars live and die, and see what happens to the civilizations living through it. Rust. Shipped v2.0.0 for macOS and Windows."></a>
 </p>
 
-<br>
-
-## ✦ Flagship — [Cosmogon](https://github.com/ashvyagni/cosmogon)
-
-**A free universe sandbox that remembers.** Start from the real Solar System, throw planets and black holes,
-watch stars live and die — and see what happens to the civilizations living through it. Rust.
-
-<table>
-  <tr>
-    <td width="50%"><img src="https://raw.githubusercontent.com/ashvyagni/cosmogon/main/docs/images/black_hole.jpg" alt="Cosmogon: a feeding black hole with ray-traced lensing"></td>
-    <td width="50%"><img src="https://raw.githubusercontent.com/ashvyagni/cosmogon/main/docs/images/milky_way.jpg" alt="Cosmogon: the Milky Way from 150,000 light-years"></td>
-  </tr>
-  <tr>
-    <td><sub>A feeding black hole — ray-traced lensing, Doppler-beamed disk</sub></td>
-    <td><sub>The Milky Way from 150,000 light-years</sub></td>
-  </tr>
-</table>
-
-[**Website**](https://ashvyagni.github.io/cosmogon/) · [**Download (macOS / Windows)**](https://github.com/ashvyagni/cosmogon/releases)
-
-<br>
-
-## ✦ Inner orbit
+<p align="center">
+  <img src="assets/h-quests.svg" width="100%" alt="Quest log">
+</p>
 
 | Project | What it is | Built with |
 |---|---|---|
