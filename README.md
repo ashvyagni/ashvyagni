@@ -63,10 +63,12 @@
   <img src="assets/h-continue.svg" width="100%" alt="Continue?">
 </p>
 
-[![Portfolio](https://img.shields.io/badge/portfolio-ashwinforge-F5B544?style=flat-square&labelColor=0A0A0B)](https://ashwinforge.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A0A0B?style=flat-square&logo=linkedin&logoColor=F5B544)](https://www.linkedin.com/in/ashwin-dandotiya-3209083b1/)
-[![YouTube](https://img.shields.io/badge/YouTube-0A0A0B?style=flat-square&logo=youtube&logoColor=F5B544)](https://youtube.com/@Fyrelynx)
-[![Discord](https://img.shields.io/badge/Discord-0A0A0B?style=flat-square&logo=discord&logoColor=F5B544)](https://discord.gg/CU2t969nfF)
-[![Instagram](https://img.shields.io/badge/Instagram-0A0A0B?style=flat-square&logo=instagram&logoColor=F5B544)](https://instagram.com/ashoutofideass)
-[![Reddit](https://img.shields.io/badge/Reddit-0A0A0B?style=flat-square&logo=reddit&logoColor=F5B544)](https://reddit.com/user/Square_Performance64)
-[![Email](https://img.shields.io/badge/Email-0A0A0B?style=flat-square&logo=gmail&logoColor=F5B544)](mailto:ahemashwin@gmail.com)
+<p align="center">
+  <a href="https://ashwinforge.vercel.app"><img src="https://img.shields.io/badge/portfolio-ashwinforge-FF6A13?style=for-the-badge&labelColor=0B0A09" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/ashwin-dandotiya-3209083b1/"><img src="https://img.shields.io/badge/LinkedIn-0B0A09?style=for-the-badge&logo=linkedin&logoColor=FF6A13" alt="LinkedIn"></a>
+  <a href="https://youtube.com/@Fyrelynx"><img src="https://img.shields.io/badge/YouTube-0B0A09?style=for-the-badge&logo=youtube&logoColor=FF6A13" alt="YouTube"></a>
+  <a href="https://discord.gg/CU2t969nfF"><img src="https://img.shields.io/badge/Discord-0B0A09?style=for-the-badge&logo=discord&logoColor=FF6A13" alt="Discord"></a>
+  <a href="https://instagram.com/ashoutofideass"><img src="https://img.shields.io/badge/Instagram-0B0A09?style=for-the-badge&logo=instagram&logoColor=FF6A13" alt="Instagram"></a>
+  <a href="https://reddit.com/user/Square_Performance64"><img src="https://img.shields.io/badge/Reddit-0B0A09?style=for-the-badge&logo=reddit&logoColor=FF6A13" alt="Reddit"></a>
+  <a href="mailto:ahemashwin@gmail.com"><img src="https://img.shields.io/badge/Email-0B0A09?style=for-the-badge&logo=gmail&logoColor=FF6A13" alt="Email"></a>
+</p>
