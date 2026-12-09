@@ -23,7 +23,8 @@
 <summary><b>Side quests: every other repo</b></summary>
 <br>
 
-**AI / tools** —
+**AI / tools:**
+[civ-rl](https://github.com/ashvyagni/civ-rl) ·
 [X-Trace](https://github.com/ashvyagni/X-Trace) ·
 [Model-H-Hub](https://github.com/ashvyagni/Model-H-Hub) ·
 [PromptPress](https://github.com/ashvyagni/PromptPress---AI-WEBSITE-BUILDER) ·
