@@ -20,7 +20,7 @@
 </p>
 
 <details>
-<summary><b>Outer orbit — every other repo</b></summary>
+<summary><b>Side quests: every other repo</b></summary>
 <br>
 
 **AI / tools** —
