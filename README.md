@@ -34,7 +34,7 @@
 [wall-e](https://github.com/ashvyagni/wall-e-) ·
 [primetrade-ds-task](https://github.com/ashvyagni/primetrade-ds-task)
 
-**Games / builds** —
+**Games / builds:**
 [Vowed](https://github.com/ashvyagni/Vowed) *(wip)* ·
 [MirrorBound](https://github.com/ashvyagni/MirrorBound) ·
 [echorunner](https://github.com/ashvyagni/echorunner) ·
